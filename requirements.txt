@@ -1,0 +1,4 @@
+pytest>=7
+# optional: z3-solver for Hoare/smt.py
+
+graphviz~=0.21
